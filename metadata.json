@@ -1,0 +1,7 @@
+{
+  "name": "Vicente Investment Partners",
+  "description": "A premier investment firm specializing in the convergence of Solar Energy and Artificial Intelligence technology, driving sustainable growth and innovation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
